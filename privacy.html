@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Venky Studio Privacy Policy</title>
+<meta name="description" content="How Venky Studio's apps use your Google account when you sign in with Google, and links to each app's full privacy policy.">
+<style>
+  :root { --ink:#1d2433; --muted:#5a6375; --line:#e3e6ec; --bg:#fbfaf7; --card:#fff; --link:#1a5fb4; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#e8eaef; --muted:#a3abba; --line:#2e3442; --bg:#161a22; --card:#1e2330; --link:#8ab4f8; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:40px 16px 64px; }
+  h1 { font-size:2rem; margin:0 0 8px; }
+  h2 { font-size:1.3rem; margin:36px 0 10px; }
+  h3 { font-size:1.05rem; margin:0 0 6px; }
+  p, ul { margin:0 0 12px; }
+  li { margin-bottom:4px; }
+  .muted { color:var(--muted); }
+  a { color:var(--link); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 18px; margin:0 0 12px; }
+  .card p:last-child, .card ul:last-child { margin-bottom:0; }
+  nav { margin-bottom:24px; font-size:.95rem; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="./">← Venky Studio</a></nav>
+
+<h1>Privacy Policy</h1>
+<p class="muted">Venky Studio · Last updated: 5 December 2026</p>
+
+<p>Venky Studio ("we", "us") is an independent developer, Venky B, in India. This page explains what our apps do with your Google account when you sign in with Google. Each app also has its own full privacy policy, linked below, covering everything else that app does; if this page and an app's own policy ever differ, the app's own policy applies to that app.</p>
+
+<h2>The short version</h2>
+<ul>
+  <li>Signing in with Google is never needed to use our apps. It only turns on a feature: a backup, family sharing, or game leaderboards and saved progress.</li>
+  <li>From your Google account we use only your email address, your account identifier and, for games, your Play Games player name. We never see your Google password.</li>
+  <li>We do not sell your data, use it for advertising, or share it with anyone except the Google services that run the feature for us.</li>
+  <li>You can delete what is stored at any time, in the app or by writing to us.</li>
+</ul>
+
+<h2>App by app</h2>
+
+<div class="card">
+  <h3>Mimu: Baby Tracker</h3>
+  <p><strong>What sign-in is for:</strong> optional family sharing (Mimu Pro), so a parent's new phone can find their family again.</p>
+  <p><strong>What we keep:</strong> the email address or account identifier of your sign-in, in Google Firebase Authentication. The shared baby log is end-to-end encrypted on your phone; we and Google cannot read it.</p>
+  <p><strong>Deleting it:</strong> Family → Your sign-in → Delete my sign-in, or see <a href="mimu/delete.html">Delete your account</a>.</p>
+  <p><a href="mimu/privacy.html">Mimu's full privacy policy</a></p>
+</div>
+
+<div class="card">
+  <h3>Divezi: Study &amp; Focus Timer</h3>
+  <p><strong>What sign-in is for:</strong> optional cloud backup (Divezi Pro), so your logbook can be restored on a new phone.</p>
+  <p><strong>What we keep:</strong> the email address and identifier of your sign-in in Google Firebase Authentication, and the backup copy of your logbook in Google Firebase, readable only with your sign-in.</p>
+  <p><strong>Deleting it:</strong> Settings → Backup and restore → Delete the cloud copy (removes the copy and the sign-in).</p>
+  <p><a href="divezi/privacy.html">Divezi's full privacy policy</a></p>
+</div>
+
+<div class="card">
+  <h3>Waddlebook: Diary with Lock</h3>
+  <p><strong>What sign-in is for:</strong> optional Google Drive backup of your journal.</p>
+  <p><strong>What we use:</strong> access only to Waddlebook's own hidden app folder in your Google Drive (the <code>drive.appdata</code> permission), not the rest of your Drive. The backup goes straight from your phone to your Drive and never passes through our servers. Your phone keeps the email address of the signed-in account, to show which Drive is used.</p>
+  <p><strong>Deleting it:</strong> turn Drive backup off in the app and choose to delete the copy, or in Google Drive on the web: Settings → Manage apps → Waddlebook → Options → Delete hidden app data.</p>
+  <p><a href="waddlebook/privacy.html">Waddlebook's full privacy policy</a></p>
+</div>
+
+<div class="card">
+  <h3>GK Trivia: General Knowledge Quiz <span class="muted">(from its next update, Android)</span></h3>
+  <p><strong>What sign-in is for:</strong> Google Play Games, for worldwide leaderboards and to save your quiz progress so it follows you to a new phone. If you use Play Games on your phone, the app signs in to it automatically; you can sign out in the Play Games app.</p>
+  <p><strong>What is used:</strong> your Play Games player name and identifier, the scores you post (shown on public leaderboards under your Play Games name) and your progress, kept in your own Play Games saved games by Google. Purchases and settings are not saved there.</p>
+  <p><a href="https://venky216.github.io/trivia-nook/privacy.html">GK Trivia's full privacy policy</a></p>
+</div>
+
+<h2>Google API Services User Data Policy</h2>
+<p>Venky Studio's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. In particular, data from your Google account is used only to provide the feature you turned on, is not used for advertising, is not sold, and is not read by people except with your permission, for security reasons, or where the law requires.</p>
+
+<h2>Where the data is kept</h2>
+<p>Firebase Authentication and Cloud Firestore (Mimu, Divezi) are services of Google that we use to store data on our behalf; Google encrypts it in transit and at rest. Google Drive backups (Waddlebook) and Play Games saved games (GK Trivia) are kept in your own Google account. Google's privacy information: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a> and <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
+
+<h2>How long we keep it, and deleting it</h2>
+<p>We keep sign-in details and cloud copies only while the feature is in use. Use the in-app steps above, or write to us from the email address of your sign-in and we will delete your sign-in and any cloud copy we hold within 30 days. You can also remove an app's access to your Google account at any time at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</p>
+
+<h2>Children</h2>
+<p>Our apps are for a general audience and are not directed at children under 13. We do not knowingly collect personal information from children.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be posted here with a new date.</p>
+
+<h2>Contact</h2>
+<p>Venky Studio (Venky B), India · <a href="mailto:venkyroyals.contact@gmail.com">venkyroyals.contact@gmail.com</a></p>
+</main>
+</body>
+</html>
