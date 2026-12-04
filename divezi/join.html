@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Join a crew on Divezi</title>
+<style>
+body{font-family:system-ui,sans-serif;margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#041233;color:#FFF3DC;text-align:center}
+main{max-width:420px;padding:32px 20px}
+h1{font-size:28px;line-height:1.2;margin:0 0 8px}
+p{line-height:1.5;color:#DCE2F6;margin:8px 0}
+.code{font-size:30px;letter-spacing:3px;color:#FFCF70;margin:18px 0;font-weight:600}
+a.btn{display:block;margin:12px 0;padding:18px;border-radius:999px;text-decoration:none;font-size:18px;font-weight:600}
+a.gold{background:#FFCF70;color:#2A1D0A}
+a.ghost{border:1px solid rgba(255,243,220,.3);color:#FFF3DC}
+small{color:#DCE2F6;opacity:.8}
+</style>
+</head>
+<body>
+<main>
+<h1 id="title">Dive with a friend on Divezi</h1>
+<p id="text">Divezi is a focus timer. Your friend invited you to their crew.</p>
+<div class="code" id="code"></div>
+<a class="btn gold" id="open" href="#">Open in Divezi</a>
+<a class="btn ghost" id="get" href="https://play.google.com/store/apps/details?id=com.venkyb.divezi">Get Divezi on Google Play</a>
+<p><small>No account is needed. In the app: Menu, Friends, "I have a code".</small></p>
+</main>
+<script>
+// The code is eight letters and digits. Anything else is ignored, so this
+// page can never be made to open another address. Nothing is sent anywhere.
+(function () {
+  var c = (new URLSearchParams(location.search).get('c') || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
+  var open = document.getElementById('open');
+  if (!/^[A-HJ-NP-Z2-9]{8}$/.test(c)) {
+    document.getElementById('text').textContent = 'This invite link is not complete. Ask your friend to send it again.';
+    open.style.display = 'none';
+    return;
+  }
+  document.getElementById('code').textContent = c.slice(0, 4) + '-' + c.slice(4);
+  var android = /Android/i.test(navigator.userAgent);
+  // On Android this opens the app, or its Play page when it is not installed.
+  open.href = android ? 'intent://join/' + c + '#Intent;scheme=divezi;package=com.venkyb.divezi;end' : 'divezi://join/' + c;
+})();
+</script>
+</body>
+</html>
