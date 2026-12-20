@@ -1,1 +1,2 @@
 google.com, pub-2495222216425740, DIRECT, f08c47fec0942fa0
+facebook.com, 1642322743803035, RESELLER, c3e20eee3f780d68
